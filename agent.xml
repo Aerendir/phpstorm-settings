@@ -1,7 +1,9 @@
 <application>
-  <component name="AgentCommitMessage"><![CDATA[{}]]></component>
+  <component name="AgentCommitMessage">{}</component>
   <component name="AgentCommitMessageAgent">{}</component>
   <component name="AgentGeneral">{}</component>
-  <component name="AgentSessionPresetState">{}</component>
+  <component name="AgentSessionPresetState"><![CDATA[{
+  "schemaVersion": 1
+}]]></component>
   <component name="AgentSessionProviderSettings">{}</component>
 </application>
