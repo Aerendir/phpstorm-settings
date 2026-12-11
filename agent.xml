@@ -2,8 +2,9 @@
   <component name="AgentCommitMessage">{}</component>
   <component name="AgentCommitMessageAgent">{}</component>
   <component name="AgentGeneral">{}</component>
-  <component name="AgentSessionPresetState"><![CDATA[{
-  "schemaVersion": 1
-}]]></component>
+  <component name="AgentSessionPresetState">{
+  &quot;schemaVersion&quot;: 1
+}</component>
   <component name="AgentSessionProviderSettings">{}</component>
+  <component name="AirCopilotSettings"><![CDATA[{}]]></component>
 </application>
