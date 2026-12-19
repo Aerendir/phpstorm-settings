@@ -17,9 +17,9 @@
     <entry key="completion.cloud.adaptive.debounce.is.active" value="true" source="SYSTEM" />
     <entry key="switched.from.classic.to.islands" value="false" source="SYSTEM" />
     <entry key="trace.state.event.service.url" value="https://api.jetbrains.cloud/trace-status" source="MANAGER" />
-    <entry key="chat.run.target.promo.enabled" value="true" source="MANAGER" />
     <entry key="platform.experiment.cloud.enabled" value="true" source="MANAGER" />
     <entry key="air.cloud.promo.enabled" value="true" source="MANAGER" />
+    <entry key="php.security.notification.advisory" value="2027-01-01 https://www.php.net/archive/2026.php#2026-12-17-1" source="MANAGER" />
   </component>
   <component name="StatusBar">
     <option name="widgets">
